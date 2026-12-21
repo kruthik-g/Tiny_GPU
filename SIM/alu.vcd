@@ -1,0 +1,57 @@
+$date
+	Thu Jul 02 22:20:14 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_tb $end
+$var wire 16 ! Y [15:0] $end
+$var reg 16 " A [15:0] $end
+$var reg 16 # B [15:0] $end
+$var reg 4 $ OP [3:0] $end
+$scope module uut $end
+$var wire 16 % A [15:0] $end
+$var wire 16 & B [15:0] $end
+$var wire 4 ' OP [3:0] $end
+$var reg 16 ( Y [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b100011 (
+b0 '
+b1010 &
+b11001 %
+b0 $
+b1010 #
+b11001 "
+b100011 !
+$end
+#10000
+b1111 !
+b1111 (
+b1 $
+b1 '
+#20000
+b11111010 !
+b11111010 (
+b10 $
+b10 '
+#30000
+b1000 !
+b1000 (
+b11 $
+b11 '
+#40000
+b11011 !
+b11011 (
+b100 $
+b100 '
+#50000
